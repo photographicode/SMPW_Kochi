@@ -19,7 +19,7 @@ A phone-first web app that lets volunteers in Kochi book public-witnessing cart 
 
 ## Stack
 
-Single-file HTML + Tailwind CSS + vanilla JavaScript, Supabase (Postgres, RPCs, realtime), hosted on GitHub Pages. Built with AI-assisted development (Claude).
+Single-file HTML + Tailwind CSS + vanilla JavaScript, Supabase (Postgres, RPCs, realtime), hosted on GitHub Pages.
 
 ## Run
 
